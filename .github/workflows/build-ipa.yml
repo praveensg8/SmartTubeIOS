@@ -10,3 +10,4 @@ jobs:
         with:
           name: SmartTube-tvOS
           path: SmartTubeApp/SmartTube-tvOS.ipa
+    runs-on: macos-15
