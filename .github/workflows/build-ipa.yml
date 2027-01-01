@@ -2,7 +2,7 @@ name: Build tvOS IPA
 on: workflow_dispatch
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
       - run: cp build-tvos-ipa.sh SmartTubeApp/ && bash SmartTubeApp/build-tvos-ipa.sh
@@ -10,4 +10,3 @@ jobs:
         with:
           name: SmartTube-tvOS
           path: SmartTubeApp/SmartTube-tvOS.ipa
-    runs-on: macos-15
